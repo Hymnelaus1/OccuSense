@@ -44,6 +44,10 @@ python run_all.py          # about 10 minutes
 python -m pytest -q tests
 ```
 
+## Reproducibility check
+
+On 18 December 2026 the repository was cloned into an empty folder, a new virtual environment was created (Python 3.12.3), `pip install -r requirements.txt` finished without errors and `python -m pytest -q tests` reported **3 passed**.
+
 ## Demo
 
 Run `run_all.py` once first (it saves the model), then:
