@@ -61,6 +61,8 @@ python demo/demo.py --csv my_data.csv      # new data with the same columns
 
 Each sample day is predicted by a model that was not trained on that day.
 
+A step-by-step list for the demo session is in [demo/DEMO_CHECKLIST.md](demo/DEMO_CHECKLIST.md).
+
 ## Method
 
 - **Preprocessing:** timestamp; new segment at gaps > 2 min; scaling and PCA inside pipelines.
