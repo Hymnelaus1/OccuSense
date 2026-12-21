@@ -50,7 +50,7 @@ On 18 December 2026 the repository was cloned into an empty folder, a new virtua
 
 ## Demo
 
-Run `run_all.py` once first (it saves the model), then:
+The trained demo model is committed (`models/saved_models/occupancy_model.joblib`); `run_all.py` rebuilds it. Then:
 
 ```bash
 python demo/demo.py                        # 22 December
